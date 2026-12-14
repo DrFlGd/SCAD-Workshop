@@ -1,0 +1,4 @@
+total 54016
+drwxr-xr-x 1 runneradmin 197121        0 Dec 14 08:45 .
+drwxr-xr-x 1 runneradmin 197121        0 Dec 14 08:45 ..
+-rwxr-xr-x 1 runneradmin 197121 55306792 Dec 14 08:45 SCAD Workshop_0.4.32_x64-setup.exe
