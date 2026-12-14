@@ -1,0 +1,5 @@
+total 268256
+drwxr-xr-x  2 runner runner      4096 Dec 14 08:37 .
+drwxr-xr-x 14 runner runner      4096 Dec 14 08:37 ..
+-rwxr-xr-x  1 runner runner 176007672 Dec 14 08:37 SCAD Workshop_0.4.32_amd64.AppImage
+-rw-r--r--  1 runner runner  98672790 Dec 14 08:37 SCAD Workshop_0.4.32_amd64.deb

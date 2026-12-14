@@ -1,0 +1,22 @@
+total 56840
+drwxr-xr-x   9 runner runner     4096 Dec 14 08:36 .
+drwxr-xr-x   3 runner runner     4096 Dec 14 08:32 ..
+-rw-r--r--   1 runner runner        0 Dec 14 08:32 .cargo-artifact-lock
+-rw-r--r--   1 runner runner        0 Dec 14 08:32 .cargo-build-lock
+-rw-r--r--   1 runner runner        0 Dec 14 08:32 .cargo-lock
+drwxr-xr-x 318 runner runner    12288 Dec 14 08:35 build
+drwxr-xr-x   4 runner runner     4096 Dec 14 08:37 bundle
+drwxr-xr-x   2 runner runner     4096 Dec 14 08:35 engine
+drwxr-xr-x   2 runner runner     4096 Dec 14 08:32 examples
+drwxr-xr-x   2 runner runner     4096 Dec 14 08:32 incremental
+drwxr-xr-x  10 runner runner     4096 Dec 14 08:35 libs
+-rw-r--r--   1 runner runner     2820 Dec 14 08:33 libworkshop_core.d
+-rw-r--r--   2 runner runner 13734962 Dec 14 08:33 libworkshop_core.rlib
+-rwxr-xr-x   2 runner runner 29564792 Dec 14 08:37 scad-workshop
+-rw-r--r--   1 runner runner    29864 Dec 14 08:36 scad-workshop.d
+drwxr-xr-x   4 runner runner     4096 Dec 14 08:35 site
+-rwxr-xr-x   2 runner runner 14826096 Dec 14 08:33 workshop-cli
+-rw-r--r--   1 runner runner     2894 Dec 14 08:33 workshop-cli.d
+ls: cannot access '/home/runner/work/_temp/home/.local/share': No such file or directory
+ls: cannot access '/home/runner/work/_temp/home/SCAD Workshop': No such file or directory
+ls: cannot access '/home/runner/work/_temp/home/SCAD Workshop/sources': No such file or directory

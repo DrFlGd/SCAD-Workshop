@@ -1,0 +1,2 @@
+
+(scad-workshop:10061): dbind-WARNING **: 08:38:33.498: AT-SPI: Error retrieving accessibility bus address: org.freedesktop.DBus.Error.ServiceUnknown: The name org.a11y.Bus was not provided by any .service files

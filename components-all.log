@@ -1,0 +1,3 @@
+pass  @threads-scad/RodExtender                      suggested        0.52s    23926 tris 
+pass  @threads-scad/ScrewThread                      suggested        0.19s     9216 tris 
+{"first example":{"pass":146,"fail":0},"later example":{"pass":21,"fail":0},"suggested":{"pass":39,"fail":0},"guessed":{"pass":145,"fail":0},"no example":{"pass":158,"fail":0},"needs input":287}
