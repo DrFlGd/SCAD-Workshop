@@ -293,7 +293,7 @@ jobs:
             wv=$(powershell -NoProfile -Command "(Get-ItemProperty 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}' -ErrorAction SilentlyContinue).pv" | tr -d '\r' || true)
             echo "WebView2 $wv"
             for host in msedgedriver.microsoft.com msedgedriver.azureedge.net; do
-              [ -n "$wv" ] && curl -fsSL -o edgedriver.zip "https://$host/$wv/edgedriver_win64.zip" && unzip -oq edgedriver.zip msedgedriver.exe && break
+              [ -n "$wv" ] && curl -fsSL -o edgedriver.zip "https://$host/$wv/edgedriver_win64.zip" && python -c "import zipfile; zipfile.ZipFile('edgedriver.zip').extract('msedgedriver.exe')" && break
             done
           fi
           [ -f msedgedriver.exe ] || cp "$EDGEWEBDRIVER/msedgedriver.exe" .
@@ -332,7 +332,8 @@ jobs:
         with: { name: cli-windows, path: bin }
       - name: Open the Linux library on Windows and compare
         run: |
-          mkdir -p "moved/My library" && cd "moved/My library" && unzip -q ../../lin/library.zip && cd ../..
+          # unpacked with Python: the Windows runner's Git Bash has no unzip any more (2026-12)
+          python -m zipfile -e lin/library.zip "moved/My library"
           bin/workshop-cli.exe library-summary --library "moved/My library" --app-site build/desktop/site > win-summary.json
           python - <<'EOF'
           import json, sys
